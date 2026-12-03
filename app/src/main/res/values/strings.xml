@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Ekran Tahlil</string>
+    <string name="accessibility_service_label">Ekran Tahlil — Orqa fon kuzatuvchisi</string>
+    <string name="accessibility_service_description">Boshqa ilovalar va saytlardagi matn hamda rasmlarni ikki marta bosish orqali tahlil qilish, oʻzgartirish, yashirish va doimiy saqlash imkonini beradi.</string>
+    <string name="nav_dashboard">Boshqaruv</string>
+    <string name="nav_browser">Brauzer</string>
+    <string name="nav_saved">Saqlanganlar</string>
+</resources>
